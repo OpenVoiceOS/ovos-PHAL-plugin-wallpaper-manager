@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.9a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-wallpaper-manager/tree/0.2.9a1) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-wallpaper-manager/compare/0.2.8a2...0.2.9a1)
+
+**Merged pull requests:**
+
+- fix: accept ovos-plugin-manager 3 [\#47](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-wallpaper-manager/pull/47) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.2.8a2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-wallpaper-manager/tree/0.2.8a2) (2026-07-31)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-wallpaper-manager/compare/0.2.8a1...0.2.8a2)
