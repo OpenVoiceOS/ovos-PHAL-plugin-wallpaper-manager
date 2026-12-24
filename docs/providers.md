@@ -107,6 +107,10 @@ bus.close()
 `set.active.provider` does not change the wallpaper on the screen.
 `change.wallpaper` then sets the first wallpaper of the provider, or asks the provider for one.
 
+The built-in provider, `ovos-PHAL-plugin-wallpaper-manager`, is different.
+Its collection contains `default.jpg`, so the manager sets the item after `default.jpg`.
+See [Next wallpaper](wallpapers.md#next-wallpaper).
+
 Send the name of a registered provider only.
 An unknown name stays saved, and the handler then stops with an error.
 

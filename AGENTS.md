@@ -28,6 +28,8 @@ The repository has no tests and no test workflow.
 
 - Do not edit `version.py` or `CHANGELOG.md`. `release_workflow.yml` and `publish_stable.yml` write them.
 - Open pull requests against `dev`. A merge to `dev` publishes an alpha release.
+  The shared `publish-alpha.yml` makes no alpha for a pull request that changes only documentation
+  pages, or for one from `allcontributors[bot]` or `pre-commit-ci[bot]`.
 - The entry point name is the key under `PHAL` in `mycroft.conf`. A new name breaks user configurations.
 - Skills depend on the bus topics. Keep the topic names.
 - When you change a topic, a reply key, a config default or a bundled image, update the page that
